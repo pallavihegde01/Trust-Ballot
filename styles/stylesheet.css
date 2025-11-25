@@ -1,0 +1,125 @@
+
+* {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #222;
+  color: white;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+#bodySection {
+  width: 27rem;
+  max-width: 90%;
+  margin: 2.5rem auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0.625rem rgba(0,0,0,0.1);
+}
+#bodySection form > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+#bodySection label {
+  flex: 1;
+}
+
+#bodySection input,
+#bodySection select {
+  width: 100%;
+}
+
+
+form h2 {
+  text-align: center;
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.625rem;
+  margin-top: 0.3rem;
+  border: 0.0625rem solid #aaa;
+  border-radius: 0.3125rem;
+  font-size: 0.875rem;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 0.3125rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.6rem;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  
+  #bodySection {
+    margin: 1.5rem auto;
+    padding: 1.2rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 768px) {
+  #bodySection {
+    width: 26rem;
+  }
+  form h2 {
+    font-size: 1.7rem;
+  }
+}

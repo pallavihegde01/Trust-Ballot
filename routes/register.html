@@ -1,0 +1,90 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="../styles/stylesheet.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Online Voting System - Register</h1>
+    </header>
+     <hr />
+    <div id="bodySection">
+      <form action="">
+        <h2>Register</h2>
+        <div>
+          <label for="name"
+            >Name:
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Enter Name"
+              required
+            />
+          </label>
+
+          <label for="mobile-number"
+            >Mobile Number:
+            <input
+              type="text"
+              name="mobile-number"
+              id="mobile-number"
+              placeholder="Enter mobile number"
+              required
+            />
+          </label>
+        </div>
+        <div>
+          <label for="password"
+            >Password:
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Enter password"
+              required
+            />
+          </label>
+
+          <label for="cnf-password"
+            >Confirm Password
+            <input
+              type="password"
+              name="cnf-password"
+              id="cnf-password"
+              placeholder="Confirm password"
+              required
+            />
+          </label>
+        </div>
+        <div>
+          <label for="address">
+            Adress:
+            <input
+              type="text"
+              name="address"
+              id="address"
+              placeholder="Address"
+              required
+            />
+          </label>
+        </div>
+        <div>
+          <label for="photo">
+            Select Image:
+            <input type="file" />
+          </label>
+
+          <label for="user-category">
+            Category:
+            <select name="user-category" id="user-category">
+              <option value="voter">Voter</option>
+              <option value="group">Group</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit">Register</button>
+        Already have an account? <a href="#">Login</a>
+      </form>
+    </div>
+  </body>
+</html>

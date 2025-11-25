@@ -1,0 +1,47 @@
+<html>
+  <head>
+    <title>TrustBallot</title>
+    <link rel="stylesheet" href="styles/stylesheet.css">
+  </head>
+  <body>
+    <header>
+      <h1>Online Voting System</h1>
+    </header>
+    <hr />
+    <div id="bodySection">
+      <form action="#">
+        <h2>Login</h2>
+
+        <label for="mobile-number">Mobile Number: 
+          <input
+            type="text"
+            name="mobile-number"
+            id="mobile-number"
+            placeholder="Enter mobile number"
+            required
+          />
+        </label>
+
+        <label for="password">Password: 
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Enter password"
+            required
+          />
+        </label>
+
+        <label for="user-category">Category: 
+          <select name="user-category" id="user-category">
+            <option value="voter">Voter</option>
+            <option value="group">Group</option>
+          </select>
+        </label>
+
+        <button type="submit">Login</button>
+        New User? <a href="#">Register</a>
+      </form>
+    </div>
+  </body>
+</html>
