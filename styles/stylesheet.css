@@ -18,7 +18,7 @@ header {
 #bodySection {
   width: 27rem;
   max-width: 90%;
-  margin: 2.5rem auto;
+  margin: 2rem auto;
   background: white;
   padding: 1.5rem;
   border-radius: 0.5rem;
@@ -79,7 +79,7 @@ button {
   border-radius: 0.3125rem;
   font-size: 1rem;
   cursor: pointer;
-  margin-top: 0.6rem;
+  margin-top: 0.4rem;
 }
 
 button:hover {
